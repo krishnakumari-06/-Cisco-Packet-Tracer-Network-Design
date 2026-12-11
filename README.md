@@ -60,8 +60,7 @@ The report includes:
 ## 6. Complete Case Study Report
 
 The complete workshop report, including the three network designs, addressing plans, configuration examples, and supporting diagrams, is included in this repository as a PDF document.
-
-**Report File:** `Cisco_Packet_Tracer_Network_Design_Report.pdf`
+**Report File:** `NIP REPORT(2)`
 
 ## 7. Submitted By
 
